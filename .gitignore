@@ -1,0 +1,41 @@
+# Virtual Environment
+venv/
+env/
+*.egg-info/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Models (очень большие файлы)
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Data (датасет)
+archive/data/
+data/
+
+# Training outputs (результаты обучения)
+runs/
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary
+*.tmp
+*.log
+.env
